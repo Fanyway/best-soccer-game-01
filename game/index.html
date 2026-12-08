@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sunset Cup — 5v5 Arcade Soccer</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="shell">
+  <header class="scoreboard" id="scoreboard">
+    <div class="team home"><span class="dot fox"></span><span class="name">EMBER FOXES</span><span class="score" id="scoreHome">0</span></div>
+    <div class="clockbox"><span id="clock">03:00</span><span id="phaseLabel">KICK-OFF</span></div>
+    <div class="team away"><span class="score" id="scoreAway">0</span><span class="name">AZURE WAVES</span><span class="dot wave"></span></div>
+  </header>
+  <div class="pitch-wrap">
+    <canvas id="game" width="960" height="600"></canvas>
+    <div class="overlay" id="overlay"></div>
+    <div class="toast" id="toast"></div>
+  </div>
+  <footer class="hud">
+    <span><b>WASD / Arrows</b> move</span>
+    <span><b>Space</b> hold to charge, release to shoot</span>
+    <span><b>X</b> pass &nbsp; <b>Shift</b> sprint</span>
+    <span><b>Click pitch</b> shoot toward click</span>
+    <span><b>P</b> pause &nbsp; <b>R</b> restart</span>
+    <span class="stamina">STAMINA <span class="bar"><span id="staminaFill"></span></span></span>
+  </footer>
+</main>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>

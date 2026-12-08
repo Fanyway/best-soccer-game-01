@@ -1,0 +1,30 @@
+* { box-sizing: border-box; }
+body { margin: 0; background: #101c2e; color: #f4f1e6; font-family: "Trebuchet MS", Verdana, sans-serif; }
+.shell { max-width: 1000px; margin: 0 auto; padding: 12px 12px 20px; }
+.scoreboard { display: flex; align-items: stretch; gap: 10px; background: #0b1524; border: 2px solid #f2b705; border-radius: 12px; padding: 8px 14px; box-shadow: 0 4px 0 #060d18; }
+.team { flex: 1; display: flex; align-items: center; gap: 10px; font-weight: 800; letter-spacing: 1px; font-size: 18px; }
+.team.away { justify-content: flex-end; }
+.score { font-size: 30px; background: #fff; color: #111; border-radius: 8px; min-width: 44px; text-align: center; padding: 2px 6px; }
+.dot { width: 16px; height: 16px; border-radius: 50%; border: 2px solid #fff; }
+.dot.fox { background: #ff6b35; }
+.dot.wave { background: #2aa8ff; }
+.clockbox { text-align: center; min-width: 120px; }
+#clock { display: block; font-size: 28px; font-weight: 900; line-height: 1; }
+#phaseLabel { font-size: 11px; letter-spacing: 2px; color: #f2b705; }
+.pitch-wrap { position: relative; margin-top: 10px; border-radius: 12px; overflow: hidden; border: 3px solid #0b1524; box-shadow: 0 8px 24px rgba(0,0,0,.45); }
+canvas { display: block; width: 100%; height: auto; background: #2e9e4f; }
+.overlay { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; background: rgba(8, 20, 38, .72); padding: 20px; }
+.overlay.hidden { display: none; }
+.overlay h1 { margin: 0 0 6px; font-size: 52px; letter-spacing: 2px; color: #f2b705; text-shadow: 0 3px 0 #7a2e00; }
+.overlay h2 { margin: 0 0 10px; font-size: 34px; color: #fff; }
+.overlay p { margin: 6px 0; font-size: 17px; max-width: 560px; line-height: 1.45; }
+.overlay .big-score { font-size: 56px; font-weight: 900; margin: 4px 0; }
+button { margin-top: 14px; font: inherit; font-size: 19px; font-weight: 800; letter-spacing: 1px; color: #111; background: #f2b705; border: none; border-radius: 999px; padding: 12px 28px; cursor: pointer; box-shadow: 0 4px 0 #a67c00; }
+button:hover { filter: brightness(1.08); }
+.toast { position: absolute; top: 14px; left: 50%; transform: translateX(-50%); background: #f2b705; color: #111; font-weight: 900; font-size: 26px; letter-spacing: 2px; padding: 8px 22px; border-radius: 999px; display: none; box-shadow: 0 4px 12px rgba(0,0,0,.4); }
+.toast.show { display: block; }
+.hud { display: flex; flex-wrap: wrap; gap: 8px 18px; margin-top: 10px; font-size: 14px; color: #cfe3ff; }
+.hud b { color: #f2b705; }
+.stamina { margin-left: auto; display: flex; align-items: center; gap: 8px; }
+.bar { display: inline-block; width: 120px; height: 10px; background: #0b1524; border-radius: 99px; overflow: hidden; border: 1px solid #567; }
+#staminaFill { display: block; height: 100%; width: 100%; background: #37d67a; }
